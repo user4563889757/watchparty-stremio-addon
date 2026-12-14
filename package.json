@@ -1,0 +1,20 @@
+{
+  "name": "watchparty-stremio-addon",
+  "version": "0.1.0",
+  "description": "WatchParty - shareable group movie-night picks for Stremio (discovery-only, no streams)",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "license": "AGPL-3.0-only",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "stremio-addon-sdk": "^1.6.10"
+  }
+}
