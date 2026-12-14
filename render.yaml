@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: watchparty-stremio-addon
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node src/index.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_PROVIDER
+        value: tmdb
+      - key: TMDB_API_KEY
+        sync: false
+      - key: BASE_URL
+        sync: false
